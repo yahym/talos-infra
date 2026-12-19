@@ -4,7 +4,7 @@ set -euo pipefail
 # Dry-run by default: pass --execute to actually kexec into Talos maintenance mode.
 
 SCHEMATIC_ID=""
-TALOS_VERSION="v1.9.5"
+TALOS_VERSION="v1.14.8"
 EXECUTE="false"
 
 while [[ $# -gt 0 ]]; do
@@ -12,7 +12,7 @@ while [[ $# -gt 0 ]]; do
     --schematic-id) SCHEMATIC_ID="$2"; shift 2 ;;
     --talos-version) TALOS_VERSION="$2"; shift 2 ;;
     --execute) EXECUTE="true"; shift ;;
-    *) echo "Usage: $0 --schematic-id <ID> [--talos-version v1.9.5] [--execute]" >&2; exit 1 ;;
+    *) echo "Usage: $0 --schematic-id <ID> [--talos-version v1.14.8] [--execute]" >&2; exit 1 ;;
   esac
 done
 

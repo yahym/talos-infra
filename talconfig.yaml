@@ -1,6 +1,6 @@
 # Example talhelper configuration for dev-eu (replace IPs & schematic ID before applying)
 clusterName: dev-eu
-talosVersion: v1.9.5
+talosVersion: v1.14.8
 kubernetesVersion: v1.32.2
 endpoint: https://192.0.2.10:6443
 cniConfig:
@@ -11,7 +11,7 @@ nodes:
     ipAddress: 192.0.2.10
     controlPlane: true
     installDisk: /dev/sda
-    talosImageURL: factory.talos.dev/installer/REPLACE_WITH_SCHEMATIC_ID
+    talosImageURL: factory.talos.dev/metal-installer/dc7b152cb3ea99b821fcb7340ce7168313ce393d663740b791c36f6e95fc8586
     networkInterfaces:
       - interface: eth0
         dhcp: true

@@ -3,8 +3,8 @@ set -euo pipefail
 
 CLUSTER_NAME="${1:-}"
 NODE_IP="${2:-}"
-TALOS_VERSION="${3:-v1.9.5}"
-SCHEMATIC_ID="${4:-REPLACE_WITH_SCHEMATIC_ID}"
+TALOS_VERSION="${3:-v1.14.8}"
+SCHEMATIC_ID="${4:-dc7b152cb3ea99b821fcb7340ce7168313ce393d663740b791c36f6e95fc8586}"
 
 if [[ -z "${CLUSTER_NAME}" || -z "${NODE_IP}" ]]; then
   echo "Usage: $0 <cluster-name> <node-ip> [talos-version] [schematic-id]" >&2

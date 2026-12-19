@@ -1,8 +1,8 @@
 param(
     [Parameter(Mandatory = $true)][string]$ClusterName,
     [Parameter(Mandatory = $true)][string]$NodeIp,
-    [string]$TalosVersion = "v1.9.5",
-    [string]$SchematicId = "REPLACE_WITH_SCHEMATIC_ID"
+    [string]$TalosVersion = "v1.14.8",
+    [string]$SchematicId = "dc7b152cb3ea99b821fcb7340ce7168313ce393d663740b791c36f6e95fc8586"
 )
 $ErrorActionPreference = "Stop"
 
