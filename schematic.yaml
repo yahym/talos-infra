@@ -1,0 +1,6 @@
+# Talos Image Factory schematic for Contabo Cloud VPS Plus + Longhorn
+customization:
+  systemExtensions:
+    officialExtensions:
+      - siderolabs/qemu-guest-agent
+      - siderolabs/iscsi-tools

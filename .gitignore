@@ -1,0 +1,16 @@
+# Secrets, generated Talos configs, and local state (NEVER commit)
+talsecret.sops.yaml
+talsecret.yaml
+talosconfig
+controlplane.yaml
+worker.yaml
+clusterconfig/
+kubeconfig
+*.dec.*
+*.key
+.env
+.terraform/
+*.tfstate
+*.tfstate.*
+tmp/
+.DS_Store

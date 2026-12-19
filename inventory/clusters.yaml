@@ -1,0 +1,58 @@
+# Local-first cluster & node inventory (update after every node change; NO SECRETS)
+domain: edoit.eu
+clusters:
+  - name: dev-eu
+    env: dev
+    region: eu-central
+    provider: contabo
+    endpoint: https://192.0.2.10:6443
+    nodes:
+      - hostname: dev-eu-cp-1
+        role: controlplane
+        plan: "Cloud VPS Plus 6 (6 vCPU, 12 GB RAM, 300 GB NVMe)"
+        publicIp: 192.0.2.10
+        privateIp: 10.10.0.10
+        installDisk: /dev/sda
+        networkInterface: eth0
+
+  - name: prod-eu
+    env: prod
+    region: eu-central
+    provider: contabo
+    endpoint: https://192.0.2.20:6443
+    nodes:
+      - hostname: prod-eu-cp-1
+        role: controlplane
+        plan: "Cloud VPS Plus 4 (4 vCPU, 8 GB RAM, 150 GB NVMe)"
+        publicIp: 192.0.2.20
+        privateIp: 10.10.1.11
+        installDisk: /dev/sda
+        networkInterface: eth0
+      - hostname: prod-eu-cp-2
+        role: controlplane
+        plan: "Cloud VPS Plus 4 (4 vCPU, 8 GB RAM, 150 GB NVMe)"
+        publicIp: 192.0.2.21
+        privateIp: 10.10.1.12
+        installDisk: /dev/sda
+        networkInterface: eth0
+      - hostname: prod-eu-cp-3
+        role: controlplane
+        plan: "Cloud VPS Plus 4 (4 vCPU, 8 GB RAM, 150 GB NVMe)"
+        publicIp: 192.0.2.22
+        privateIp: 10.10.1.13
+        installDisk: /dev/sda
+        networkInterface: eth0
+
+  - name: prod-us
+    env: prod
+    region: us-east
+    provider: contabo
+    endpoint: https://192.0.2.30:6443
+    nodes: []
+
+  - name: prod-asia
+    env: prod
+    region: ap-southeast
+    provider: contabo
+    endpoint: https://192.0.2.40:6443
+    nodes: []
