@@ -5,12 +5,12 @@ clusters:
     env: dev
     region: eu-central
     provider: contabo
-    endpoint: https://192.0.2.10:6443
+    endpoint: https://192.168.1.78:6443
     nodes:
       - hostname: dev-eu-cp-1
         role: controlplane
         plan: "Cloud VPS Plus 6 (6 vCPU, 12 GB RAM, 300 GB NVMe)"
-        publicIp: 192.0.2.10
+        publicIp: 192.168.1.78
         privateIp: 10.10.0.10
         installDisk: /dev/sda
         networkInterface: eth0

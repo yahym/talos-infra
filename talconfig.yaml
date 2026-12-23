@@ -1,19 +1,18 @@
-# Example talhelper configuration for dev-eu (replace IPs & schematic ID before applying)
 clusterName: dev-eu
 talosVersion: v1.14.8
 kubernetesVersion: v1.32.2
-endpoint: https://192.0.2.10:6443
+endpoint: https://192.168.1.78:6443
 cniConfig:
   name: none # Cilium installed as CNI
 
 nodes:
   - hostname: dev-eu-cp-1
-    ipAddress: 192.0.2.10
+    ipAddress: 192.168.1.78
     controlPlane: true
     installDisk: /dev/sda
     talosImageURL: factory.talos.dev/metal-installer/dc7b152cb3ea99b821fcb7340ce7168313ce393d663740b791c36f6e95fc8586
     networkInterfaces:
-      - interface: eth0
+      - interface: enp0s3 # Matches your Ubuntu/VirtualBox NIC name
         dhcp: true
 
 patches:

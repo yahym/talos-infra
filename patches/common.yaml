@@ -1,11 +1,6 @@
 # Common Talos machine config patch applied to all Contabo clusters
 cluster:
   allowSchedulingOnControlPlanes: true
-  network:
-    cni:
-      name: none # Cilium replaces default Flannel
-  proxy:
-    disabled: true # Cilium eBPF kube-proxy replacement
 machine:
   install:
     wipe: true
